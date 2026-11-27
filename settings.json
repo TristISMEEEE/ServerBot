@@ -8,7 +8,7 @@
   "server": {
     "ip": "LiterallyJstAServer.aternos.me",
     "port": 19378,
-    "version": "26.3",
+    "version": "1.20.1",
     "try-creative": false
   },
   "position": {
@@ -19,7 +19,7 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": false,
+      "enabled": true,
       "password": "SoloPlayz"
     },
     "anti-afk": {
@@ -27,13 +27,13 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": false,
+      "enabled": true,
       "repeat": false,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium Server? https://discord.gg/VRMUnDkf95"
+        "",
+        "",
+        ""
       ]
     },
     "chat-log": true,
